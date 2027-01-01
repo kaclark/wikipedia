@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#881f2b" />
+    <title>Offline articles · Wikipedia Reader</title>
+    <link rel="manifest" href="/manifest.json" />
+    <script src="/host.js?v=@ASSET_VERSION@"></script>
+    <link rel="stylesheet" href="/style.css?v=@ASSET_VERSION@" />
+    <link rel="icon" href="/mark.svg?v=@ASSET_VERSION@" />
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap bar">
+        <a href="/" class="brand"
+          ><img src="/mark.svg?v=@ASSET_VERSION@" width="45" alt="" />Wikipedia</a
+        >
+        <div class="account">
+          <label class="round" title="Toggle dark mode">
+            <input
+              class="theme-switch"
+              type="checkbox"
+              role="switch"
+              autocomplete="off"
+              data-action="theme"
+              aria-label="Toggle dark mode"
+            />
+            <svg class="icon" aria-hidden="true">
+              <use href="/icons.svg#moon" />
+            </svg>
+            <svg class="icon" aria-hidden="true">
+              <use href="/icons.svg#sun" />
+            </svg>
+          </label>
+        </div>
+      </div>
+    </header>
+    <main class="wrap narrow">
+      <h1>Offline articles</h1>
+      <p>
+        Use “Read offline” on an article to keep its text in this browser.
+        Anyone using this browser can read these copies, even after sign-out.
+      </p>
+      <div id="copies"></div>
+      <p><a class="read" href="/">Return to Wikipedia →</a></p>
+    </main>
+  </body>
+</html>

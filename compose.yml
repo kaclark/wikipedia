@@ -1,0 +1,29 @@
+services:
+  reader:
+    build: .
+    ports:
+      - "9332:9332"
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: ${ZIM_FILE:-./wikipedia_en_all_maxi_2026-12.zim}
+        target: /archive.zim
+        read_only: true
+        bind:
+          create_host_path: false
+      - library:/data
+    environment:
+      SECURE_COOKIE: ${SECURE_COOKIE:-0}
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  library:
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${READER_SUBNET:-10.93.32.0/28}

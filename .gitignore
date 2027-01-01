@@ -1,0 +1,7 @@
+*.zim
+*.db*
+.env
+*.o
+node_modules/
+.ruff_cache/
+.backups/

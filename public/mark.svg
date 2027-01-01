@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>Wikipedia Reader</title>
+  <defs>
+    <linearGradient id="binding" x1="0.22" y1="0" x2="0.72" y2="1">
+      <stop stop-color="#b82f40"/>
+      <stop offset=".58" stop-color="#901c31"/>
+      <stop offset="1" stop-color="#641023"/>
+    </linearGradient>
+    <linearGradient id="ivory" x2="0" y2="1">
+      <stop stop-color="#fffefa"/>
+      <stop offset="1" stop-color="#ffeac4"/>
+    </linearGradient>
+    <path id="letter" d="M12 32h34v5c-7 .4-8.5 1.8-6.6 7L51 76l10-26-3.1-8C56.4 38.6 55 37.5 50 37v-5h32v5c-7.2.4-8.6 1.9-6.6 7L87 75l10.7-30C99.6 39.7 98 38 90 37v-5h26v5c-6 .7-8.4 2.7-10.7 8.5L85 97h-6L64.4 59 49 97h-6L22 44.6C20 39.6 18.4 37.8 12 37Z"/>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#binding)"/>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#letter" y="2" fill="#490a1c" opacity=".5"/>
+    <use xlink:href="#letter" fill="url(#ivory)"/>
+  </g>
+</svg>
