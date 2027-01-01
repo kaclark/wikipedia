@@ -1,0 +1,24 @@
+services:
+  reader:
+    ports: !reset []
+    environment:
+      SECURE_COOKIE: "1"
+  proxy:
+    image: caddy:2-alpine
+    command:
+      - caddy
+      - reverse-proxy
+      - --from
+      - "${READER_DOMAIN:?Set READER_DOMAIN in .env to your hostname}"
+      - --to
+      - reader:9332
+    depends_on:
+      - reader
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - certificates:/data
+    restart: unless-stopped
+volumes:
+  certificates:
